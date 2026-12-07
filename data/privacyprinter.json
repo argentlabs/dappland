@@ -1,0 +1,63 @@
+{
+  "name": "Privacy Printer",
+  "description": "Privacy Printer is a trading terminal and token launchpad built for Starknet. Trade Starknet tokens with all swaps routed through Ekubo, and bridge assets in from other chains via NEAR Intents without leaving the app. Discover newly launched tokens or launch your own, and earn through the built-in referral program. $PP is the Privacy Printer token, launched on Launchy and trading on Ekubo (PP/STRK).",
+  "short_description": "Starknet trading terminal & launchpad",
+  "tags": ["DeFi", "Bridges"],
+  "contracts": [
+    {
+      "name": "PP Token",
+      "address": "0x003F076664308ee8DaB8d5A3418A3Bd2D42f55B94c1cF818Fe84Cdb03e26e994"
+    },
+    {
+      "name": "Printer launcher (STRK pairs)",
+      "address": "0x07fa0c3cc6ab6a653360b1d83667b41a8b5a6738a5a45f7ec524fb0d3bc553d8"
+    },
+    {
+      "name": "Printer launcher (PP pairs)",
+      "address": "0x0699104ab07e0a1272b1e0aa833c9717e6fe9262d689de56c28e5a349490af63"
+    },
+    {
+      "name": "Printer launcher (ZEC pairs)",
+      "address": "0x023cbd4a52a3e21ce4f2dad49e99f37ce5ceac41d1a33e9708e17ed949fae075"
+    },
+    {
+      "name": "Printer launcher (strkBTC pairs)",
+      "address": "0x0041f243cc01e5a322ca7bf3008c6f2214f49a7b5c556c0c55d8828f227550c7"
+    }
+  ],
+  "sepoliaContracts": [],
+  "audits": [],
+  "verified": false,
+  "dotm": false,
+  "links": {
+    "website": "https://privacyprinter.fun/?utm_source=dappland",
+    "careers": "",
+    "twitter": "https://x.com/privacyprinter",
+    "telegram": "https://t.me/privacyprinter",
+    "discord": "",
+    "github": "",
+    "youtube": "",
+    "medium": "",
+    "mirror": ""
+  },
+  "twitterName": "privacyprinter",
+  "teamInfo": {
+    "contactEmail": "privacyprinter@gmail.com",
+    "founded": "2026-12-06T00:00:00.000Z",
+    "anonymous": true
+  },
+  "tokens": [
+    {
+      "address": "0x003F076664308ee8DaB8d5A3418A3Bd2D42f55B94c1cF818Fe84Cdb03e26e994",
+      "symbol": "PP"
+    }
+  ],
+  "nft": {},
+  "media": {
+    "logoUrl": "/dapps/privacyprinter/privacyprinter-logo.png",
+    "bannerUrl": "/dapps/privacyprinter/privacyprinter-banner.png",
+    "previewUrl": "/dapps/privacyprinter/privacyprinter-preview.png",
+    "videoUrl": "",
+    "gallery": []
+  }
+}
