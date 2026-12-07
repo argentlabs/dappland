@@ -7,6 +7,22 @@
     {
       "name": "PP Token",
       "address": "0x003F076664308ee8DaB8d5A3418A3Bd2D42f55B94c1cF818Fe84Cdb03e26e994"
+    },
+    {
+      "name": "Printer launcher (STRK pairs)",
+      "address": "0x07fa0c3cc6ab6a653360b1d83667b41a8b5a6738a5a45f7ec524fb0d3bc553d8"
+    },
+    {
+      "name": "Printer launcher (PP pairs)",
+      "address": "0x0699104ab07e0a1272b1e0aa833c9717e6fe9262d689de56c28e5a349490af63"
+    },
+    {
+      "name": "Printer launcher (ZEC pairs)",
+      "address": "0x023cbd4a52a3e21ce4f2dad49e99f37ce5ceac41d1a33e9708e17ed949fae075"
+    },
+    {
+      "name": "Printer launcher (strkBTC pairs)",
+      "address": "0x0041f243cc01e5a322ca7bf3008c6f2214f49a7b5c556c0c55d8828f227550c7"
     }
   ],
   "sepoliaContracts": [],
@@ -26,8 +42,8 @@
   },
   "twitterName": "privacyprinter",
   "teamInfo": {
-    "contactEmail": "[NEEDS HABIB: contact email]",
-    "founded": "[NEEDS HABIB: YYYY-MM-DDT00:00:00.000Z]",
+    "contactEmail": "privacyprinter@gmail.com",
+    "founded": "2026-12-06T00:00:00.000Z",
     "anonymous": true
   },
   "tokens": [
