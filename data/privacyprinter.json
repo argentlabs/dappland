@@ -1,0 +1,47 @@
+{
+  "name": "Privacy Printer",
+  "description": "Privacy Printer is a trading terminal and token launchpad built for Starknet. Trade Starknet tokens with all swaps routed through Ekubo, and bridge assets in from other chains via NEAR Intents without leaving the app. Discover newly launched tokens or launch your own, and earn through the built-in referral program. $PP is the Privacy Printer token, launched on Launchy and trading on Ekubo (PP/STRK).",
+  "short_description": "Starknet trading terminal & launchpad",
+  "tags": ["DeFi", "Bridges"],
+  "contracts": [
+    {
+      "name": "PP Token",
+      "address": "0x003F076664308ee8DaB8d5A3418A3Bd2D42f55B94c1cF818Fe84Cdb03e26e994"
+    }
+  ],
+  "sepoliaContracts": [],
+  "audits": [],
+  "verified": false,
+  "dotm": false,
+  "links": {
+    "website": "https://privacyprinter.fun/?utm_source=dappland",
+    "careers": "",
+    "twitter": "https://x.com/privacyprinter",
+    "telegram": "https://t.me/privacyprinter",
+    "discord": "",
+    "github": "",
+    "youtube": "",
+    "medium": "",
+    "mirror": ""
+  },
+  "twitterName": "privacyprinter",
+  "teamInfo": {
+    "contactEmail": "[NEEDS HABIB: contact email]",
+    "founded": "[NEEDS HABIB: YYYY-MM-DDT00:00:00.000Z]",
+    "anonymous": true
+  },
+  "tokens": [
+    {
+      "address": "0x003F076664308ee8DaB8d5A3418A3Bd2D42f55B94c1cF818Fe84Cdb03e26e994",
+      "symbol": "PP"
+    }
+  ],
+  "nft": {},
+  "media": {
+    "logoUrl": "/dapps/privacyprinter/privacyprinter-logo.png",
+    "bannerUrl": "/dapps/privacyprinter/privacyprinter-banner.png",
+    "previewUrl": "/dapps/privacyprinter/privacyprinter-preview.png",
+    "videoUrl": "",
+    "gallery": []
+  }
+}
