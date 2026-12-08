@@ -1,0 +1,75 @@
+{
+  "name": "STARKPad",
+  "description": "STARKPad is a token launchpad and trading terminal on Starknet. Creators launch a token in one transaction on a bonding curve that graduates into a full-range Ekubo pool, with the liquidity locked forever. Traders get live charts and best-price swaps split across Starknet venues, and users can bridge in from other chains.",
+  "short_description": "Starknet launchpad",
+  "tags": ["DeFi"],
+  "contracts": [
+    {
+      "name": "Curve pad",
+      "address": "0x047736b80d5bc29516bb11bca8a473127510b960606597b2e04d15083ebacc89"
+    },
+    {
+      "name": "StarkPad Router",
+      "address": "0x03481bc59444ed2402ea45d0f9d2f4fcaa00f5056a9d65ae923d5c10dacf35ee"
+    },
+    {
+      "name": "Fee locker",
+      "address": "0x007e64319cf296e0a4946d63e9060de28412cd174612d0a2e4c44aa4da27fda8"
+    },
+    {
+      "name": "Locker v5",
+      "address": "0x06d99263cb61c10dc20f5038606e01d24c41dcb991c8d99bb7fd0d8565552f93"
+    },
+    {
+      "name": "Tax pool v5",
+      "address": "0x0512b9e40f7399e369e01cecdf0ddb831d31f456cf5177148b0e37a18de63fe3"
+    },
+    {
+      "name": "Locker v4",
+      "address": "0x0190653f92a1aa8e5834b687775cfa9c0c15899f3be22396d98dff46983c989f"
+    },
+    {
+      "name": "Tax pool v4",
+      "address": "0x00d8456ececd1450b1c6dae82ece5adeb367ba3a04ced4bc13b650577f7e9eed"
+    },
+    {
+      "name": "Vault",
+      "address": "0x04273542df1269fb2bad1f8f4505253301547c42f860b03fa3d06ae6915a4e75"
+    }
+  ],
+  "sepoliaContracts": [],
+  "audits": [],
+  "verified": false,
+  "dotm": false,
+  "links": {
+    "website": "https://starkpad.fun/?utm_source=dappland",
+    "careers": "",
+    "twitter": "https://x.com/STARKPad_STRK",
+    "telegram": "https://t.me/STARKPad_strknet",
+    "discord": "",
+    "github": "",
+    "youtube": "",
+    "medium": "",
+    "mirror": ""
+  },
+  "twitterName": "@STARKPad_STRK",
+  "teamInfo": {
+    "contactEmail": "",
+    "founded": "2026-10-11T00:00:00.000Z",
+    "anonymous": true
+  },
+  "tokens": [
+    {
+      "address": "0x039db4cc1c98ebb3e7dbf74b9af26f551a114e8de10dadce764b070386acc779",
+      "symbol": "STARKPAD"
+    }
+  ],
+  "nft": {},
+  "media": {
+    "logoUrl": "/dapps/starkpad/starkpad-logo.png",
+    "bannerUrl": "/dapps/starkpad/starkpad-banner.png",
+    "previewUrl": "/dapps/starkpad/starkpad-preview.png",
+    "videoUrl": "",
+    "gallery": []
+  }
+}
