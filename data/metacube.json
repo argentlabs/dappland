@@ -1,7 +1,7 @@
 {
   "name": "Metacube",
-  "description": "Metacube is a free-to-play, massively multiplayer web browser game on Starknet. Players join thousands of others in an epic quest to conquer and dismantle the mysterious Metacube, collecting unique NFTs and digital assets along the way. The game features the exclusive Metacube: Genesis and Metacube: Passcards collections, offering players special powers and unique advantages in the game world.",
-  "short_description": "Massively Multiplayer, free-to-play game on Starknet.",
+  "description": "Metacube: Quantum Resistance is a free-to-play, open-source massively multiplayer 3D voxel browser game on Starknet. Jump in as a guest in under 5 seconds to break 16,777,216 shared blocks on Zerith-9, fight 5 multi-phase Grift Lord bosses, and uncover tradable Starknet NFTs from the All Stars, Genesis, and Passcards collections.",
+  "short_description": "Free-to-play open-source 3D voxel MMO on Starknet (16.7M shared blocks).",
   "tags": ["Games", "NFTs"],
   "contracts": [
     {
@@ -38,8 +38,8 @@
     "careers": "mailto:contact@metacube.games",
     "twitter": "https://x.com/MetacubeGames",
     "telegram": "",
-    "discord": "https://discord.gg/3Ka4jACr7b",
-    "github": "https://github.com/metacube-games",
+    "discord": "https://discord.gg/hXxr7VCp78",
+    "github": "https://github.com/metacube-games/metacube.games",
     "youtube": "https://www.youtube.com/@metacube8650",
     "medium": "",
     "mirror": ""
