@@ -1,0 +1,60 @@
+{
+  "name": "Qubyt",
+  "description": "Qubyt is a coin launchpad and DEX on Starknet. Anyone can launch a coin in one tap, and it trades right away on Qubyt DEX or Ekubo, with its starting liquidity locked. Creators pick a 1-5% pool fee and earn a share of it. Gas is sponsored, so new users can start without holding STRK. Part of the platform fees buys back and burns QBYT.",
+  "short_description": "Coin launchpad",
+  "tags": [
+    "DeFi"
+  ],
+  "contracts": [
+    {
+      "name": "Qubyt: Launcher",
+      "address": "0x07a8463abb62b8dbd2c9852ec82c9711122897eaf2b55800e22a63db03c81c06"
+    },
+    {
+      "name": "Qubyt DEX: Factory",
+      "address": "0x067f3070544f1370c169f8b6979e1d08be12870129a460c3a13c4efc5e1439f6"
+    },
+    {
+      "name": "Qubyt DEX: Router",
+      "address": "0x05c136c401d12856001574e364cd3a7e75b96173aeceb670cc37391de5f81690"
+    },
+    {
+      "name": "Qubyt DEX: Launcher",
+      "address": "0x05210ce26c6e33ec183d94eff53358f797d1e743ced8d7cedfecf311e229cefd"
+    }
+  ],
+  "sepoliaContracts": [],
+  "audits": [],
+  "verified": false,
+  "dotm": false,
+  "links": {
+    "website": "https://qubyt.fun/?utm_source=dappland",
+    "careers": "",
+    "twitter": "https://twitter.com/qubytfun",
+    "telegram": "https://t.me/qubytfun",
+    "discord": "",
+    "github": "https://github.com/Qubytfun/qubyt-contracts",
+    "youtube": "",
+    "medium": "",
+    "mirror": ""
+  },
+  "twitterName": "qubytfun",
+  "teamInfo": {
+    "contactEmail": "hello@qubyt.fun",
+    "founded": "2026-12-06T00:00:00.000Z",
+    "anonymous": true
+  },
+  "tokens": [
+    {
+      "address": "0x044e0672fd5e50de73696693d3d9eebf3a06490d8b0012b6f0203c0d5325eccc",
+      "symbol": "QBYT"
+    }
+  ],
+  "nft": {},
+  "media": {
+    "logoUrl": "/dapps/qubyt/qubyt-logo.png",
+    "bannerUrl": "/dapps/qubyt/qubyt-banner.jpg",
+    "previewUrl": "/dapps/qubyt/qubyt-preview.jpg",
+    "gallery": []
+  }
+}
