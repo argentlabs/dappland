@@ -1,7 +1,7 @@
 {
   "name": "KuboFun",
   "description": "KuboFun is a Starknet token launchpad and trading ecosystem. Users can discover token launches, create and trade tokens, swap through integrated liquidity routes, and manage multi-wallet trading activity from one platform.",
-  "short_description": "Starknet token launchpad",
+  "short_description": "Token launchpad",
   "tags": [
     "DeFi"
   ],
