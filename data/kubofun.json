@@ -1,0 +1,48 @@
+{
+  "name": "KuboFun",
+  "description": "KuboFun is a Starknet token launchpad and trading ecosystem. Users can discover token launches, create and trade tokens, swap through integrated liquidity routes, and manage multi-wallet trading activity from one platform.",
+  "short_description": "Starknet token launchpad",
+  "tags": [
+    "DeFi"
+  ],
+  "contracts": [
+    {
+      "name": "KuboFun Factory",
+      "address": "0x07a88c82355665b3c104bcf2b7bd323789a66a629a188ec59c3d74c5e80b73dd"
+    }
+  ],
+  "sepoliaContracts": [],
+  "audits": [],
+  "verified": false,
+  "dotm": false,
+  "links": {
+    "website": "https://kubofun.app/?utm_source=dappland",
+    "careers": "",
+    "twitter": "https://x.com/Kubofun_app",
+    "telegram": "https://t.me/KuboFun",
+    "discord": "",
+    "github": "https://github.com/vukagba/KUBO.FUN",
+    "youtube": "",
+    "medium": "",
+    "mirror": ""
+  },
+  "twitterName": "Kubofun_app",
+  "teamInfo": {
+    "founded": "2026-12-21T00:00:00.000Z",
+    "anonymous": true
+  },
+  "tokens": [
+    {
+      "address": "0x2323bf6affe6b9b694a8a8be7fd8994683101347f18c6c619e43197d7a49ca4",
+      "symbol": "KUBO"
+    }
+  ],
+  "nft": {},
+  "media": {
+    "logoUrl": "/dapps/kubofun/kubofun-logo.png",
+    "bannerUrl": "/dapps/kubofun/kubofun-banner.svg",
+    "previewUrl": "/dapps/kubofun/kubofun-preview.svg",
+    "videoUrl": "",
+    "gallery": []
+  }
+}
